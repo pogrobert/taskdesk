@@ -137,7 +137,7 @@
       "longClick"
     ],
     "decision": "Main interface review 2026-12-16, exc-touch / browser.long-press",
-    "review": "Search unification across web, iOS and Android did not change browser touch gestures or desktop context clicks; the exception still applies."
+    "review": "Search unification and moving group removal into the Android filter chip preserve the existing long press; browser touch gestures and desktop context clicks remain unchanged."
   },
   "settings.passwords.bind-key": {
     "on": [
